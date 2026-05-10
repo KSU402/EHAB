@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Osama Yasser - Professional Web Developer Portfolio. Expert in creating modern, responsive websites and web applications.">
+    <meta name="keywords" content="Web Developer, Frontend Developer, Backend Developer, Full Stack, Osama Yasser, Portfolio">
+    <meta name="author" content="Osama Yasser">
+    <title>Ehab | Web Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Segoe+UI:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- ================================================
+         NAVIGATION
+    ================================================= -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">OY</div>
+                <span>Ehab<span></span></span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#about" class="nav-link" data-en="About" data-ar="عني">About</a></li>
+                <li><a href="#skills" class="nav-link" data-en="Skills" data-ar="المهارات">Skills</a></li>
+                <li><a href="#services" class="nav-link" data-en="Services" data-ar="الخدمات">Services</a></li>
+                <li><a href="#portfolio" class="nav-link" data-en="Portfolio" data-ar="أعمالي">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link" data-en="Testimonials" data-ar="آراء العملاء">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل معي">Contact</a></li>
+                <li>
+                    <div class="lang-switch" id="langSwitch" onclick="toggleLanguage()">
+                        <span id="langText">العربية</span>
+                        <i class="fas fa-globe"></i>
+                    </div>
+                </li>
+            </ul>
+            
+            <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================================================
+         HERO SECTION
+    ================================================= -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span data-en="Available for Freelance Projects" data-ar="متاح للمشاريع المستقلة">Available for Freelance Projects</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-en="Hi, I'm" data-ar="مرحباً، أنا">Hi, I'm</span>
+                    <span class="highlight">Ehab</span>
+                    <br>
+                    <span data-en="Web Developer" data-ar="مطور ويب">Web Developer</span>
+                </h1>
+                <p class="hero-subtitle" data-en="I craft beautiful, functional, and user-friendly websites that help businesses grow and succeed in the digital world." data-ar="أقوم بتصميم وتطوير مواقع ويب جميلة ووظيفية وسهلة الاستخدام تساعد الشركات على النمو والنجاح في العالم الرقمي.">
+                    I craft beautiful, functional, and user-friendly websites that help businesses grow and succeed in the digital world.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">0</span>
+                        <span class="stat-label" data-en="Projects Done" data-ar="مشروع مكتمل">Projects Done</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="30">0</span>
+                        <span class="stat-label" data-en="Happy Clients" data-ar="عميل سعيد">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label" data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</span>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span data-en="Hire Me" data-ar="توظيفي">Hire Me</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#portfolio" class="btn btn-secondary">
+                        <span data-en="View Projects" data-ar="عرض المشاريع">View Projects</span>
+                        <i class="fas fa-briefcase"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <div class="hero-blob"></div>
+                    <div class="hero-image-wrapper">
+                        <div class="hero-avatar-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="floating-icons">
+                        <div class="floating-icon"><i class="fab fa-html5"></i></div>
+                        <div class="floating-icon"><i class="fab fa-css3-alt"></i></div>
+                        <div class="floating-icon"><i class="fab fa-js"></i></div>
+                        <div class="floating-icon"><i class="fab fa-react"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span data-en="Scroll Down" data-ar="مرر للأسفل">Scroll Down</span>
+            <div class="scroll-mouse"></div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         ABOUT SECTION
+    ================================================= -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-image reveal-left">
+                <div class="about-image-wrapper">
+                    <div class="about-img" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0066CC, #003366);">
+                        <i class="fas fa-code" style="font-size: 8rem; color: white;"></i>
+                    </div>
+                </div>
+                <div class="experience-badge">
+                    <span class="number">5+</span>
+                    <span class="text" data-en="Years of Experience" data-ar="سنوات من الخبرة">Years of Experience</span>
+                </div>
+            </div>
+            
+            <div class="about-content reveal-right">
+                <h2>
+                    <span data-en="About" data-ar="عن">About</span> 
+                    <span data-en="Me" data-ar="نفسي">Me</span>
+                </h2>
+                <div class="about-text">
+                    <p data-en="I'm Ehab, a passionate Web Developer with over 5 years of experience in creating stunning digital experiences. I specialize in building responsive, user-friendly websites and web applications that not only look great but also perform exceptionally." data-ar="أنا ايهاب ، مطور ويب شغوف يتمتع بأكثر من 5 سنوات من الخبرة في إنشاء تجارب رقمية مذهلة. أتخصص في بناء مواقع وتطبيقات ويب متجاوبة وسهلة الاستخدام لا تبدو رائعة فحسب، بل تؤدي أداءً استثنائياً أيضاً.">
+                        I'm Ehab, a passionate Web Developer with over 5 years of experience in creating stunning digital experiences. I specialize in building responsive, user-friendly websites and web applications that not only look great but also perform exceptionally.
+                    </p>
+                    <p data-en="My approach combines creativity with technical expertise to deliver solutions that meet your business goals. I believe in clean code, modern design, and seamless user experiences." data-ar="يجمع نهجي بين الإبداع والخبرة التقنية لتقديم حلول تلبي أهداف عملك. أؤمن بالكود النظيف والتصميم الحديث وتجارب المستخدم السلسة.">
+                        My approach combines creativity with technical expertise to deliver solutions that meet your business goals. I believe in clean code, modern design, and seamless user experiences.
+                    </p>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                        <span class="feature-text" data-en="Responsive Design" data-ar="تصميم متجاوب">Responsive Design</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+                        <span class="feature-text" data-en="Fast Performance" data-ar="أداء سريع">Fast Performance</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <span class="feature-text" data-en="Secure Code" data-ar="كود آمن">Secure Code</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <span class="feature-text" data-en="24/7 Support" data-ar="دعم على مدار الساعة">24/7 Support</span>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn btn-primary">
+                    <span data-en="Let's Talk" data-ar="لنتحدث">Let's Talk</span>
+                    <i class="fas fa-comments"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         SKILLS SECTION
+    ================================================= -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 data-en="My Skills" data-ar="مهاراتي">My Skills</h2>
+                <p data-en="Technologies and tools I work with to bring your ideas to life" data-ar="التقنيات والأدوات التي أعمل بها لتحويل أفكارك إلى واقع">
+                    Technologies and tools I work with to bring your ideas to life
+                </p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card reveal stagger-1">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h4>HTML5</h4>
+                    <p data-en="Semantic markup & accessibility" data-ar="الترميز الدلالي وسهولة الوصول">Semantic markup & accessibility</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="95"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-2">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h4>CSS3 / SASS</h4>
+                    <p data-en="Modern styling & animations" data-ar="التنسيق الحديث والحركات">Modern styling & animations</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="90"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-3">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h4>JavaScript</h4>
+                    <p data-en="ES6+ & DOM manipulation" data-ar="ES6+ والتلاعب بـ DOM">ES6+ & DOM manipulation</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="88"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-4">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <h4>React.js</h4>
+                    <p data-en="Component-based UI development" data-ar="تطوير واجهات مستخدم قائمة على المكونات">Component-based UI development</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="85"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-5">
+                    <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                    <h4>Node.js</h4>
+                    <p data-en="Server-side JavaScript" data-ar="جافاسكريبت من جانب الخادم">Server-side JavaScript</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="80"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-6">
+                    <div class="skill-icon"><i class="fab fa-php"></i></div>
+                    <h4>PHP</h4>
+                    <p data-en="Backend development" data-ar="تطوير الواجهة الخلفية">Backend development</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="82"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-1">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h4>MySQL / MongoDB</h4>
+                    <p data-en="Database design & management" data-ar="تصميم وإدارة قواعد البيانات">Database design & management</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="78"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card reveal stagger-2">
+                    <div class="skill-icon"><i class="fab fa-wordpress"></i></div>
+                    <h4>WordPress</h4>
+                    <p data-en="CMS development & customization" data-ar="تطوير وتخصيص أنظمة إدارة المحتوى">CMS development & customization</p>
+                    <div class="skill-level">
+                        <div class="skill-level-fill" data-level="88"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         SERVICES SECTION
+    ================================================= -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 data-en="What I Offer" data-ar="ما أقدمه">What I Offer</h2>
+                <p data-en="Professional web development services tailored to your needs" data-ar="خدمات تطوير ويب احترافية مصممة لتلبية احتياجاتك">
+                    Professional web development services tailored to your needs
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card reveal stagger-1">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h4 data-en="Web Design" data-ar="تصميم الويب">Web Design</h4>
+                    <p data-en="Creating visually stunning and intuitive designs that capture your brand identity and engage your audience effectively." data-ar="إنشاء تصاميم بصرية مذهلة وبديهية تعكس هوية علامتك التجارية وتجذب جمهورك بفعالية.">
+                        Creating visually stunning and intuitive designs that capture your brand identity and engage your audience effectively.
+                    </p>
+                </div>
+                
+                <div class="service-card reveal stagger-2">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h4 data-en="Web Development" data-ar="تطوير الويب">Web Development</h4>
+                    <p data-en="Building fast, secure, and scalable websites using the latest technologies and best practices in the industry." data-ar="بناء مواقع ويب سريعة وآمنة وقابلة للتوسع باستخدام أحدث التقنيات وأفضل الممارسات في الصناعة.">
+                        Building fast, secure, and scalable websites using the latest technologies and best practices in the industry.
+                    </p>
+                </div>
+                
+                <div class="service-card reveal stagger-3">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h4 data-en="Responsive Design" data-ar="تصميم متجاوب">Responsive Design</h4>
+                    <p data-en="Ensuring your website looks and works perfectly on all devices, from desktops to smartphones and tablets." data-ar="ضمان أن موقعك يظهر ويعمل بشكل مثالي على جميع الأجهزة، من أجهزة الكمبيوتر إلى الهواتف الذكية والأجهزة اللوحية.">
+                        Ensuring your website looks and works perfectly on all devices, from desktops to smartphones and tablets.
+                    </p>
+                </div>
+                
+                <div class="service-card reveal stagger-4">
+                    <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h4 data-en="E-Commerce" data-ar="التجارة الإلكترونية">E-Commerce</h4>
+                    <p data-en="Developing powerful online stores with secure payment integration, inventory management, and seamless checkout experiences." data-ar="تطوير متاجر إلكترونية قوية مع تكامل دفع آمن وإدارة المخزون وتجارب دفع سلسة.">
+                        Developing powerful online stores with secure payment integration, inventory management, and seamless checkout experiences.
+                    </p>
+                </div>
+                
+                <div class="service-card reveal stagger-5">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h4 data-en="SEO Optimization" data-ar="تحسين محركات البحث">SEO Optimization</h4>
+                    <p data-en="Optimizing your website for search engines to improve visibility, drive organic traffic, and increase conversions." data-ar="تحسين موقعك لمحركات البحث لتحسين الظهور وجذب الزيارات العضوية وزيادة التحويلات.">
+                        Optimizing your website for search engines to improve visibility, drive organic traffic, and increase conversions.
+                    </p>
+                </div>
+                
+                <div class="service-card reveal stagger-6">
+                    <div class="service-icon"><i class="fas fa-tools"></i></div>
+                    <h4 data-en="Maintenance & Support" data-ar="الصيانة والدعم">Maintenance & Support</h4>
+                    <p data-en="Providing ongoing maintenance, updates, and technical support to keep your website running smoothly and securely." data-ar="تقديم الصيانة المستمرة والتحديثات والدعم التقني للحفاظ على عمل موقعك بسلاسة وأمان.">
+                        Providing ongoing maintenance, updates, and technical support to keep your website running smoothly and securely.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         PORTFOLIO SECTION
+    ================================================= -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 data-en="My Portfolio" data-ar="معرض أعمالي">My Portfolio</h2>
+                <p data-en="A showcase of my recent projects and creative work" data-ar="عرض لأحدث مشاريعي وأعمالي الإبداعية">
+                    A showcase of my recent projects and creative work
+                </p>
+            </div>
+            
+            <div class="portfolio-filter reveal">
+                <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter-btn" data-filter="web" data-en="Web Design" data-ar="تصميم ويب">Web Design</button>
+                <button class="filter-btn" data-filter="app" data-en="Web Apps" data-ar="تطبيقات ويب">Web Apps</button>
+                <button class="filter-btn" data-filter="ecommerce" data-en="E-Commerce" data-ar="تجارة إلكترونية">E-Commerce</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal" data-category="web">
+                    <div class="portfolio-placeholder">
+                        <i class="fas fa-globe"></i>
+                        <span data-en="Corporate Website" data-ar="موقع شركة">Corporate Website</span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 data-en="Corporate Website" data-ar="موقع شركة">Corporate Website</h4>
+                        <p data-en="Modern business website with CMS integration" data-ar="موقع أعمال حديث مع تكامل نظام إدارة المحتوى">Modern business website with CMS integration</p>
+                        <a href="#" class="btn btn-primary">
+                            <span data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item reveal" data-category="ecommerce">
+                    <div class="portfolio-placeholder">
+                        <i class="fas fa-store"></i>
+                        <span data-en="Online Store" data-ar="متجر إلكتروني">Online Store</span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 data-en="E-Commerce Platform" data-ar="منصة تجارة إلكترونية">E-Commerce Platform</h4>
+                        <p data-en="Full-featured online store with payment gateway" data-ar="متجر إلكتروني كامل الميزات مع بوابة دفع">Full-featured online store with payment gateway</p>
+                        <a href="#" class="btn btn-primary">
+                            <span data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item reveal" data-category="app">
+                    <div class="portfolio-placeholder">
+                        <i class="fas fa-tasks"></i>
+                        <span data-en="Task Manager" data-ar="مدير المهام">Task Manager</span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 data-en="Task Management App" data-ar="تطبيق إدارة المهام">Task Management App</h4>
+                        <p data-en="React-based productivity application" data-ar="تطبيق إنتاجية مبني بـ React">React-based productivity application</p>
+                        <a href="#" class="btn btn-primary">
+                            <span data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item reveal" data-category="web">
+                    <div class="portfolio-placeholder">
+                        <i class="fas fa-blog"></i>
+                        <span data-en="Blog Platform" data-ar="منصة مدونة">Blog Platform</span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 data-en="Blog Platform" data-ar="منصة مدونة">Blog Platform</h4>
+                        <p data-en="WordPress blog with custom theme" data-ar="مدونة ووردبريس مع قالب مخصص">WordPress blog with custom theme</p>
+                        <a href="#" class="btn btn-primary">
+                            <span data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item reveal" data-category="app">
+                    <div class="portfolio-placeholder">
+                        <i class="fas fa-chart-line"></i>
+                        <span data-en="Dashboard" data-ar="لوحة تحكم">Dashboard</span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 data-en="Analytics Dashboard" data-ar="لوحة تحكم تحليلية">Analytics Dashboard</h4>
+                        <p data-en="Real-time data visualization dashboard" data-ar="لوحة تحكم للبيانات في الوقت الحقيقي">Real-time data visualization dashboard</p>
+                        <a href="#" class="btn btn-primary">
+                            <span data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item reveal" data-category="ecommerce">
+                    <div class="portfolio-placeholder">
+                        <i class="fas fa-utensils"></i>
+                        <span data-en="Restaurant Site" data-ar="موقع مطعم">Restaurant Site</span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h4 data-en="Restaurant Website" data-ar="موقع مطعم">Restaurant Website</h4>
+                        <p data-en="Online ordering system with menu management" data-ar="نظام طلبات أونلاين مع إدارة القائمة">Online ordering system with menu management</p>
+                        <a href="#" class="btn btn-primary">
+                            <span data-en="View Project" data-ar="عرض المشروع">View Project</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         TESTIMONIALS SECTION
+    ================================================= -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 data-en="Client Reviews" data-ar="آراء العملاء">Client Reviews</h2>
+                <p data-en="What my clients say about working with me" data-ar="ما يقوله عملائي عن العمل معي">
+                    What my clients say about working with me
+                </p>
+            </div>
+            
+            <div class="testimonials-slider reveal">
+                <div class="testimonials-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-en="Ehab delivered an exceptional website that exceeded our expectations. His attention to detail and commitment to quality is remarkable. Highly recommended!" data-ar="قدم ايهاب موقعًا استثنائيًا تجاوز توقعاتنا. اهتمامه بالتفاصيل والتزامه بالجودة رائع. موصى به بشدة!">
+                                Ehab delivered an exceptional website that exceeded our expectations. His attention to detail and commitment to quality is remarkable. Highly recommended!
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-img" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0066CC, #003366); color: white; font-weight: bold;">A</div>
+                                <div class="author-info">
+                                    <h5 data-en="Ahmed Mohammed" data-ar="أحمد محمد">Ahmed Mohammed</h5>
+                                    <span data-en="CEO, Tech Solutions" data-ar="الرئيس التنفيذي، تك سوليوشنز">CEO, Tech Solutions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-en="Working with Ehab was a pleasure. He understood our requirements perfectly and delivered a beautiful, functional e-commerce store that increased our sales significantly." data-ar="كان العمل مع ايهاب ممتعًا. فهم متطلباتنا بشكل مثالي وقدم متجرًا إلكترونيًا جميلاً ووظيفيًا زاد مبيعاتنا بشكل كبير.">
+                                Working with Ehab was a pleasure. He understood our requirements perfectly and delivered a beautiful, functional e-commerce store that increased our sales significantly.
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-img" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0066CC, #003366); color: white; font-weight: bold;">S</div>
+                                <div class="author-info">
+                                    <h5 data-en="Sarah Ali" data-ar="سارة علي">Sarah Ali</h5>
+                                    <span data-en="Store Owner" data-ar="صاحبة متجر">Store Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-en="Professional, responsive, and highly skilled. Osama transformed our outdated website into a modern, fast, and user-friendly platform. Great communication throughout the project." data-ar="محترف ومتجاوب وماهر للغاية. حوّل ايهاب موقعنا القديم إلى منصة حديثة وسريعة وسهلة الاستخدام. تواصل رائع طوال المشروع.">
+                                Professional, responsive, and highly skilled. Osama transformed our outdated website into a modern, fast, and user-friendly platform. Great communication throughout the project.
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-img" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0066CC, #003366); color: white; font-weight: bold;">M</div>
+                                <div class="author-info">
+                                    <h5 data-en="Mahmoud Hassan" data-ar="محمود حسن">Mahmoud Hassan</h5>
+                                    <span data-en="Marketing Director" data-ar="مدير التسويق">Marketing Director</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-en="Ehab's expertise in web development is outstanding. He created a custom web application for our business that streamlined our operations. His technical skills are top-notch." data-ar="خبرة ايهاب في تطوير الويب متميزة. أنشأ تطبيق ويب مخصص لأعمالنا بسّط عملياتنا. مهاراته التقنية ممتازة.">
+                                Ehab's expertise in web development is outstanding. He created a custom web application for our business that streamlined our operations. His technical skills are top-notch.
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-img" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0066CC, #003366); color: white; font-weight: bold;">K</div>
+                                <div class="author-info">
+                                    <h5 data-en="Khalid Ibrahim" data-ar="خالد إبراهيم">Khalid Ibrahim</h5>
+                                    <span data-en="Business Owner" data-ar="صاحب عمل">Business Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-controls">
+                <button class="testimonial-btn" onclick="slideTestimonial(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="testimonial-dots">
+                    <span class="dot active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                </div>
+                <button class="testimonial-btn" onclick="slideTestimonial(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         CONTACT SECTION
+    ================================================= -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info reveal-left">
+                <h3 data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</h3>
+                <p data-en="Have a project in mind? Let's discuss how I can help bring your ideas to life." data-ar="لديك مشروع في ذهنك؟ دعنا نناقش كيف يمكنني مساعدتك في تحويل أفكارك إلى واقع.">
+                    Have a project in mind? Let's discuss how I can help bring your ideas to life.
+                </p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h5 data-en="Email" data-ar="البريد الإلكتروني">Email</h5>
+                            <p>Ehab151@email.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h5 data-en="Phone" data-ar="الهاتف">Phone</h5>
+                            <p>+20 123 456 7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h5 data-en="Location" data-ar="الموقع">Location</h5>
+                            <p data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="contact-form-wrapper reveal-right">
+                <h3 data-en="Send Me a Message" data-ar="أرسل لي رسالة">Send Me a Message</h3>
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" data-en="Your Name" data-ar="اسمك">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-en="Your Email" data-ar="بريدك الإلكتروني">Your Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone" data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected data-en="Select a subject" data-ar="اختر موضوعاً">Select a subject</option>
+                                <option value="web-design" data-en="Web Design" data-ar="تصميم ويب">Web Design</option>
+                                <option value="web-development" data-en="Web Development" data-ar="تطوير ويب">Web Development</option>
+                                <option value="ecommerce" data-en="E-Commerce" data-ar="تجارة إلكترونية">E-Commerce</option>
+                                <option value="other" data-en="Other" data-ar="أخرى">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" data-en="Your Message" data-ar="رسالتك">Your Message</label>
+                        <textarea id="message" name="message" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================
+         FOOTER
+    ================================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">OY</div>
+                        <span>Ehab<span>Yasser</span></span>
+                    </div>
+                    <p data-en="Creating exceptional digital experiences that help businesses thrive in the modern world. Let's build something amazing together." data-ar="إنشاء تجارب رقمية استثنائية تساعد الشركات على الازدهار في العالم الحديث. لنبنِ شيئًا مذهلاً معًا.">
+                        Creating exceptional digital experiences that help businesses thrive in the modern world. Let's build something amazing together.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="#about" data-en="About" data-ar="عني">About</a></li>
+                        <li><a href="#services" data-en="Services" data-ar="الخدمات">Services</a></li>
+                        <li><a href="#portfolio" data-en="Portfolio" data-ar="أعمالي">Portfolio</a></li>
+                        <li><a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-en="Services" data-ar="الخدمات">Services</h4>
+                    <ul>
+                        <li><a href="#" data-en="Web Design" data-ar="تصميم الويب">Web Design</a></li>
+                        <li><a href="#" data-en="Web Development" data-ar="تطوير الويب">Web Development</a></li>
+                        <li><a href="#" data-en="E-Commerce" data-ar="التجارة الإلكترونية">E-Commerce</a></li>
+                        <li><a href="#" data-en="SEO Optimization" data-ar="تحسين محركات البحث">SEO Optimization</a></li>
+                        <li><a href="#" data-en="Support" data-ar="الدعم">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-en="Contact Info" data-ar="معلومات الاتصال">Contact Info</h4>
+                    <ul>
+                        <li><a href="mailto:Ehab@email.com"><i class="fas fa-envelope"></i> osama.yasser@email.com</a></li>
+                        <li><a href="tel:+201234567890"><i class="fas fa-phone"></i> +20 123 456 7890</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> <span data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-en="© 2024 Ehab. All rights reserved." data-ar="© 2024 ايهاب . جميع الحقوق محفوظة.">
+                    © 2024 Ehab. All rights reserved.
+                </p>
+                <div class="footer-bottom-links">
+                    <a href="#" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+                    <a href="#" data-en="Terms of Service" data-ar="شروط الخدمة">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
